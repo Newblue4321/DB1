@@ -17,4 +17,4 @@
       { "text": "Kuchen", "item": { "quantity": 1, "price_per_unit": 3.30 },
         "vat_amounts": [ { "percentage": 7, "incl_vat": 3.30 } ] }
     ]
-  }
+  
