@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "type": "receipt",
+  "cash_register": { "serial_number": "TEST-001" },
+  "head": {
+    "number": "42",
+    "date": "2026-12-15T12:30:00+01:00",
+    "seller": { "name": "Testcafé" }
+  },
+  "data": {
+    "currency": "EUR",
+    "full_amount_incl_vat": 9.70,
+    "payment_types": [ { "name": "Bar", "amount": 9.70 } ],
+    "lines": [
+      { "text": "Kaffee", "item": { "quantity": 2, "price_per_unit": 3.20 },
+        "vat_amounts": [ { "percentage": 19, "incl_vat": 6.40 } ] },
+      { "text": "Kuchen", "item": { "quantity": 1, "price_per_unit": 3.30 },
+        "vat_amounts": [ { "percentage": 7, "incl_vat": 3.30 } ] }
+    ]
+  }
+}
